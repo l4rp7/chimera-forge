@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chimera-forge"
+version = "0.2.0"
+description = "Autonomous Paper-to-Model Weight-Space Compiler & Tournament Engine for Kaggle TPU v5e-8"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+tpu = ["jax", "optax", "safetensors", "huggingface_hub"]

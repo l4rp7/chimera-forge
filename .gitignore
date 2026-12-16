@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.npz
+champion_dryrun/
+scout_plugins/
+.DS_Store
